@@ -1,0 +1,3 @@
+# yt-dlp must be installed separately (curl binary or pip)
+# Optional for prettier console output:
+rich>=13.0
